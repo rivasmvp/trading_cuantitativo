@@ -115,7 +115,7 @@ def scrapear_tickers():
     mis_tickers = (
         indices_etfs + commodities_sectoriales + renta_fija + 
         tech_semis + consumo_autos + salud + energia + 
-        banca + industria + mineria_materials + utilities_reits
+        banca + industria + utilities_reits
     )
 
     if mis_tickers:
