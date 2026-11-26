@@ -27,7 +27,7 @@ tech_semis = [
         'ORCL', 'CRM', 'ADBE', 'NOW', 'SNOW', 'PLTR', 'UBER', 'ABNB', 'SHOP', 'MELI', 'PYPL', 
         'COIN', 'ROKU', 'NET', 'TEAM', 'DDOG', 'ZS', 'CRWD', 'ANET', 'PANW', 'AMAT', 
         'LRCX', 'MU', 'TXN', 'ADI', 'MRVL', 'ASML', 'ARM', 'TSM', 'ENPH', 'FSLR', 'CDNS', 
-        'SNPS', 'KLAC', 'NXPI', 'STM', 'ON', 'DELL', 'HPQ', 'WDC', 'BTC-USD'
+        'SNPS', 'KLAC', 'NXPI', 'STM', 'ON', 'DELL', 'HPQ', 'WDC'
     ]
 
 consumo_autos = [
@@ -55,12 +55,6 @@ banca = [
 industria = [
         'BA', 'LMT', 'RTX', 'NOC', 'GD', 'CAT', 'DE', 'HON', 'GE', 'MMM', 'UPS', 'FDX', 
         'UNP', 'CSX', 'NSC', 'WM', 'EMR', 'ETN', 'PH', 'ITW', 'GEV', 'ACN'
-    ]
-
-mineria_materials = [
-        'RIO', 'BHP', 'VALE', 'FCX', 'SCCO', 'NEM', 'GOLD', 'AEM', 'PAAS', 'AA', 'CLF', 
-        'NUE', 'STLD', 'APD', 'SHW', 'ECL', 'DOW', 'DD', 'CCJ', 'TECK', 'TX', 'ADM', 'BG', 
-        'MOS', 'CTVA', 'LIN'
     ]
 
 utilities_reits = [
