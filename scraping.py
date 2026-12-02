@@ -2,11 +2,6 @@ import time
 import pandas as pd
 import yfinance as yf
 
-commodities_sectoriales = [
-            'XLE', 'XLB', 'XLU', 'XME', 'GDX', 'GLD', 'SLV', 'USO', 'DBC', 'DBA', 'COPX', 'URA', 
-            'XLI', 'XLF', 'XLRE', 'XLY', 'XLV', 'XBI', 'XLC', 'XLK', 'SMH', 'XLP', 'CIBR', 'IBB', 
-            'ICLN', 'ARKK', 'UNG'
-        ]
 
 indices_etfs = [
             'SPY', 'SPXL', 'TQQQ', 'QQQ', 'DIA', 'IWM', 'EEM', 'EWJ', 'VOO', 'VTI', 'EFA', 'VNQ'
@@ -62,11 +57,6 @@ utilities_reits = [
         'CHTR', 'CMCSA', 'VOD', 'AMX', 'BCE', 'ED', 'PLD', 'AMT'
     ]
 
-import time
-import pandas as pd
-import yfinance as yf
-
-
 def get_vix(temporalidad: str = "1d", periodo: str = "1y") -> pd.DataFrame:
     """
     Descarga datos históricos del índice VIX (^VIX) usando yfinance.
@@ -105,13 +95,10 @@ def get_vix(temporalidad: str = "1d", periodo: str = "1y") -> pd.DataFrame:
     return df_vix
 
 def get_sectores():
-    sectores = (commodities_sectoriales)
+    sectores = (commodities_sectoriales + indices_etfs)
     return sectores
 
 def scrapear_tickers():
-    
-    # --- UNIVERSO DE CEDEARS Y ETFS POR SECTOR ---
-    # --- UNIFICA LAS LISTAS ---
     mis_tickers = (
         indices_etfs + commodities_sectoriales + renta_fija + 
         tech_semis + consumo_autos + salud + energia + 
